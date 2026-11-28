@@ -2,5 +2,6 @@
 data/
 who/
 outputs_paper6/
+outputs_paper6_v2/
 .ipynb_checkpoints/
 __pycache__/
