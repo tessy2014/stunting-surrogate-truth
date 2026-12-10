@@ -1,0 +1,12 @@
+{
+ "version": "2.1",
+ "python": "3.12.3",
+ "sklearn": "1.9.1",
+ "depths": {
+  "RF": 12,
+  "GBM": 12,
+  "MLP": 12,
+  "XGB": 13
+ },
+ "grouped_internal_split_keys_shared": 0
+}

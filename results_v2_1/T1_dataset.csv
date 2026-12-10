@@ -1,0 +1,13 @@
+,Value
+Rows in file,120999
+Rows after cleaning,120999
+Exact duplicate rows,81574
+"Unique (age, sex, height) vectors",34945
+Vectors with conflicting labels,12
+Age range (months),0–60
+Height range (cm),40.0–128.0
+Female (%),50.4
+Class: severely stunted,19869 (16.4%)
+Class: stunted,13815 (11.4%)
+Class: normal,67755 (56.0%)
+Class: tall,19560 (16.2%)

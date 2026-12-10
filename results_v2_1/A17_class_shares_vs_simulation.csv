@@ -1,0 +1,5 @@
+class,records,share_dataset,probability_in_simulate_dataset
+severely stunted,19869,0.164207968660898,0.16
+stunted,13815,0.11417449730989512,0.11
+normal,67755,0.5599633054818635,0.57
+tall,19560,0.16165422854734338,0.16

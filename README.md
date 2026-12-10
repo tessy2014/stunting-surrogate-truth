@@ -1,6 +1,6 @@
-# Global surrogate explanations versus the WHO growth standard rule (v2.0)
+# Global surrogate explanations versus the WHO growth standard rule (v2.1)
 
-Code for the paper **"Global Surrogate Explanations Fail to Recover WHO Growth Standard Rules in Child Stunting Classification Despite High Fidelity"** (T. Badriyah, S. W. Arifhana, F. M. Humaira, R. Faradisa, A. Zakiyah), submitted to the *International Journal of Intelligent Engineering and Systems*.
+Code for the paper **"Global Surrogate Trees Fail to Recover WHO Growth Standard Rules in Child Stunting Classification Despite High Fidelity"** (T. Badriyah, S. W. Arifhana, F. M. Humaira, R. Faradisa, A. Zakiyah), submitted to the *International Journal of Intelligent Engineering and Systems*.
 
 The notebook checks whether global surrogates fitted to black-box classifiers (random forest, histogram gradient boosting, MLP, XGBoost) recover the WHO length/height-for-age rule that reproduces the labels of a public stunting dataset. Two surrogate families are compared: CART trees and a spline-additive logistic surrogate.
 
@@ -9,10 +9,20 @@ The notebook checks whether global surrogates fitted to black-box classifiers (r
 | File | Description |
 |---|---|
 | `Paper6_Surrogate_Truth_Recovery.ipynb` | Full analysis, Sections 1–13. Outputs: Tables T1–T8, audit and control tables A1–A13, Figures F1–F9 |
+| `Paper6_v2_1_round2_checks.ipynb` | Additional checks of revision round 2 (A14–A17); runs Sections 1–7 of the main notebook unchanged, then the new checks |
+| `results_v2/` | Outputs of the run reported in the paper (v2.0 notebook) |
+| `results_v2_1/` | Outputs of the round-2 checks (A14–A17) and the re-run of Sections 1–7 |
 | `requirements.txt` | Python packages |
 
 ## Version history
 
+- **v2.1** (revision round 2) adds `Paper6_v2_1_round2_checks.ipynb` and `results_v2_1/`:
+  - A14: GBM and MLP early stopping with random versus grouped internal validation, and without early stopping;
+  - A15, A15b: discretisation error of the WHO rule itself on 0.05, 0.1 and 0.2 cm grids, and all boundary errors against the grid-evaluated rule;
+  - A16: random forests compared on the same naive test records with and without duplicate exposure, with a size-matched control;
+  - A17: dataset class shares versus the probabilities used in the simulation.
+
+  The round-2 run used scikit-learn 1.9.1. Splits, RF and MLP results are identical to v2.0; GBM and XGBoost differ slightly from the v2.0 run with scikit-learn 1.8.0 (for example, the selected XGBoost surrogate depth is 13 instead of 11). The paper reports the v2.0 results in `results_v2/`; A14 compares its variants within one run.
 - **v2.0** (revision after peer review) adds the following:
   - reconciled dataset accounting (A1);
   - full disagreement and rounding audits (A2, A3);

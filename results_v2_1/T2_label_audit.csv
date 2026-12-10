@@ -1,0 +1,5 @@
+rule,tall_cut,month24,concordance,kappa,n_disagree
+"tall>+3 SD, month24=height",3.0,height,0.9950908685195745,0.9920841520261087,594
+"tall>+3 SD, month24=length",3.0,length,0.9949916941462326,0.9919233090116004,606
+"tall>+2 SD, month24=length",2.0,length,0.884048628501062,0.8254990976927036,14030
+"tall>+2 SD, month24=height",2.0,height,0.8836767246010298,0.8249624850802725,14075
