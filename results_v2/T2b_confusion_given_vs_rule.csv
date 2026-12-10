@@ -1,0 +1,5 @@
+,rule: severely stunted,rule: stunted,rule: normal,rule: tall
+given: severely stunted,19852,17,0,0
+given: stunted,183,13438,194,0
+given: normal,0,2,67558,195
+given: tall,0,0,3,19557

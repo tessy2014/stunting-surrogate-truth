@@ -1,0 +1,14 @@
+Partition,records,record_share,unique_keys,key_share,label_rule_disagreements,conflicting_keys,n_severely stunted,n_stunted,n_normal,n_tall
+fit (black box),63480,0.5246324349788015,18345.0,0.524967806553155,308.0,9.0,10455.0,7079.0,35648.0,10298.0
+explanation (surrogate),21017,0.17369565037727586,6116.0,0.17501788524824724,125.0,0.0,3458.0,2385.0,11678.0,3496.0
+test,36502,0.3016719146439227,10484.0,0.3000143081985978,161.0,3.0,5956.0,4351.0,20429.0,5766.0
+explanation CV fold 1 (validation),4204,0.03474408879412227,1224.0,0.035026470167405926,23.0,0.0,692.0,477.0,2336.0,699.0
+explanation CV fold 2 (validation),4204,0.03474408879412227,1223.0,0.03499785377021033,7.0,0.0,692.0,477.0,2335.0,700.0
+explanation CV fold 3 (validation),4203,0.03473582426301044,1223.0,0.03499785377021033,22.0,0.0,692.0,477.0,2335.0,699.0
+explanation CV fold 4 (validation),4203,0.03473582426301044,1222.0,0.03496923737301474,30.0,0.0,691.0,477.0,2336.0,699.0
+explanation CV fold 5 (validation),4203,0.03473582426301044,1224.0,0.035026470167405926,43.0,0.0,691.0,477.0,2336.0,699.0
+CHECK fit ∩ explanation keys,0,,,,,,,,,
+CHECK fit ∩ test keys,0,,,,,,,,,
+CHECK explanation ∩ test keys,0,,,,,,,,,
+CHECK keys shared between CV validation folds,0,,,,,,,,,
+CHECK keys shared between CV train and validation (max over folds),0,,,,,,,,,

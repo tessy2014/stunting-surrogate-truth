@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "operational_rule": "tall>+3 SD, month24=height",
+  "concordance": 0.9950908685195745,
+  "depths": {
+    "RF": 12,
+    "GBM": 12,
+    "MLP": 12,
+    "XGB": 11
+  },
+  "knots": {
+    "RF": 4,
+    "GBM": 6,
+    "MLP": 6,
+    "XGB": 6
+  },
+  "smoke_test": false,
+  "quick": false,
+  "n_boot": 30,
+  "sim_reps": 10
+}

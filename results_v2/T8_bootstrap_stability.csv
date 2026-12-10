@@ -1,0 +1,10 @@
+,RF surrogate
+Root feature (mode),height_cm
+Root agreement,1.0
+Leaves mean ± SD,226.8 ± 9.4
+SUR_BandAgree mean [2.5–97.5%],0.758 [0.742–0.772]
+SUR_MAE_z_m3 mean [2.5–97.5%],0.349 [0.295–0.436]
+SUR_MAE_z_m2 mean [2.5–97.5%],0.323 [0.274–0.359]
+SUR_MAE_z_tall mean [2.5–97.5%],0.346 [0.249–0.703]
+Gap_SUR_minus_BB_cm mean [2.5–97.5%],0.762 [0.642–0.894]
+SexRatio_SUR mean [2.5–97.5%],0.335 [0.150–0.576]

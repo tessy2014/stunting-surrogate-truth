@@ -1,0 +1,15 @@
+Quantity,Count,Note
+Records in file,120999,all rows of the CSV
+Records with a missing value,0,removed
+Records after cleaning,120999,analysed
+"Exact duplicate rows (age, sex, height as recorded, label), beyond the first occurrence",81574,n − unique rows
+"Unique rows (age, sex, height as recorded, label)",39425,
+"Unique feature vectors, height as recorded",39425,
+"Unique feature vectors, height rounded to 0.1 cm (grouping key)",34945,groups of the split
+Redundant records with respect to the grouping key (n − unique keys),86054,
+Records whose key occurs in more than one record (all members of repeated groups),116349,
+Keys that occur once,4650,
+Heights recorded with more than one decimal,5999,explains rows ≠ keys
+Ages recorded as non-whole months,0,rounded to whole months
+Keys with conflicting labels,12,kept as recorded
+Records in keys with conflicting labels,57,kept as recorded

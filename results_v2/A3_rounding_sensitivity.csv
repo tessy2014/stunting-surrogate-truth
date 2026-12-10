@@ -1,0 +1,10 @@
+Variant,concordance,n_disagree,n_disagree_at_-3,n_disagree_at_-2,n_disagree_at_+3
+operational rule g*,0.9950908685195745,594,200,196,198
+z rounded to 2 decimals,0.9955784758551723,535,143,243,149
+z rounded to 1 decimal,0.9845866494764419,1865,523,839,503
+"z rounded to 2 decimals, cut-off inclusive",0.9953222753907057,566,273,144,149
+height rounded to 0.1 cm,0.9949999586773445,605,206,201,198
+height rounded to 0.5 cm,0.9870081570922073,1572,493,559,520
+height rounded to 1 cm,0.9743551599599997,3103,965,1118,1020
+age floored to whole months,0.9950908685195745,594,200,196,198
+length table at 24 months,0.9949916941462326,606,217,198,191
